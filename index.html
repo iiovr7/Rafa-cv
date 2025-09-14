@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rafa CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Afacad+Flux&family=Epunda+Sans:ital,wght@0,300..900;1,300..900&display=swap');
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {
+      font-family: 'Epunda Sans', sans-serif;
+      background: #0f1724;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+    }
+    header {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 4px solid rgba(255, 255, 255, 0.2);
+      margin-bottom: 20px;
+    }
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .about {
+      font-size: 16px;
+      color: #cbd5e1;
+      max-width: 600px;
+      margin-bottom: 30px;
+    }
+    .contact {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .contact a {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      transition: background 0.3s;
+    }
+    .contact a:hover {
+      background: #06b6d4;
+    }
+    @media (max-width: 600px) {
+      header {
+        font-size: 20px;
+      }
+      .photo {
+        width: 120px;
+        height: 120px;
+      }
+      .about {
+        font-size: 14px;
+        max-width: 90vw;
+      }
+      .contact a {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+      }
+      body {
+        padding: 10px;
+      }
+    }
+    @media (min-width: 900px) {
+      header {
+        font-size: 32px;
+      }
+      .photo {
+        width: 180px;
+        height: 180px;
+      }
+      .about {
+        font-size: 16px;
+        max-width: 600px;
+      }
+      .contact a {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+      }
+      .contact a svg {
+        width: 24px;
+        height: 24px;
+      }
+      body {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>Rafa Badri</header>
+
+  <div class="photo">
+    <img src="pic/personal.jpg" alt="PP">
+  </div>
+
+  <p class="about">BSc in Chemistry, passionate about analysis and quality, combining scientific expertise with leadership to create real impact.</p>
+
+  <div class="contact">
+    <a href="tel:+966545542169" title="Phone">
+      <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M7 2C5.9 2 5 2.9 5 4v16c0 1.1 0.9 2 2 2h10c1.1 0 2-0.9 2-2V4c0-1.1-0.9-2-2-2H7zm0 2h10v16H7V4zm5 17a1 1 0 110-2 1 1 0 010 2z"/></svg>
+    </a>
+    <a href="mailto:Rafambdri@gmail.com" title="Email">
+      <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm0 2v.01L12 13 20 6.01V6H4zm16 2.24l-8 6.76-8-6.76V18h16V8.24z"/></svg>
+    </a>
+    <a href="https://sa.linkedin.com/in/rafa-badri-287426b6" target="_blank" title="LinkedIn">
+      <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.76 0-5 2.24-5 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5v-14c0-2.76-2.24-5-5-5zm-11 19h-3v-10h3v10zm-1.5-11.25c-.97 0-1.75-.78-1.75-1.75s.78-1.75 1.75-1.75 1.75.78 1.75 1.75-.78 1.75-1.75 1.75zm13.5 11.25h-3v-5.5c0-1.1-.9-2-2-2s-2 .9-2 2v5.5h-3v-10h3v1.5c.41-.59 1.09-1.5 2.5-1.5 1.93 0 3.5 1.57 3.5 3.5v6.5z"/></svg>
+    </a>
+    <a href="https://x.com/irav_wp?s=21" target="_blank" title="X">
+      <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M17.53 3H21l-7.19 7.72L22 21h-6.09l-4.84-5.44L5.47 21H2l7.57-8.13L2 3h6.18l4.38 4.93L17.53 3zm-2.13 15.19h1.71l-5.47-6.13-1.71-1.91-5.47-6.13h1.71l5.47 6.13 1.71 1.91 5.47 6.13z"/></svg>
+    </a>
+    <a href="RafaBadriCV.pdf" target="_blank" title="CV">
+      <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M6 2a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6H6zm7 7V3.5L18.5 9H13z"/></svg>
+    </a>
+  </div>
+
+</body>
+</html>
